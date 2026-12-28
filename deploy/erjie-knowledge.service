@@ -1,0 +1,16 @@
+[Unit]
+Description=Erjie knowledge base API (二阶变量知识库)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/erjie-knowledge
+EnvironmentFile=/opt/erjie-knowledge/.env
+ExecStart=/opt/erjie-knowledge/.venv/bin/python -m server.api
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

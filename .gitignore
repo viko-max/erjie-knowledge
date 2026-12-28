@@ -1,0 +1,20 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+server/keys.json
+server/usage.json
+server/registrations.json
+
+# 语料与索引不入库：本地/服务器保留，可用 python -m src.sync --ingest 与 python -m src.build 重建
+articles/
+clean/
+chunks/
+index/
+index.json
+corpus.json
+corpus.csv
+tmp_batch_55.json
+*.tar
+*.tar.gz

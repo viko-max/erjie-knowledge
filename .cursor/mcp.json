@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "erjie-knowledge": {
+      "command": "C:\\Users\\14698\\Desktop\\中美模型\\erjie-knowledge\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "src.mcp_server"],
+      "env": {
+        "PYTHONPATH": "C:\\Users\\14698\\Desktop\\中美模型\\erjie-knowledge"
+      }
+    }
+  }
+}

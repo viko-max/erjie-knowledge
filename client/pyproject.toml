@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "erjie-client"
+version = "0.1.0"
+description = "二阶变量知识库读者客户端（CLI / MCP）"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.0.0"]
+
+[project.scripts]
+erjie = "client.__main__:main"
+
+[tool.setuptools]
+packages = ["client"]
+
+[tool.setuptools.package-dir]
+client = "."
